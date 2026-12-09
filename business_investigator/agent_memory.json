@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "timestamp": "2026-12-05T16:00:53+00:00",
+      "revenue": {
+        "previous_month": 1000000,
+        "last_month": 820000,
+        "change": -180000,
+        "change_percent": -18.0
+      },
+      "lesson": "Based on the revenue figures, here's a short lesson:\n\nDecreasing revenue month-over-month can lead to a cumulative effect, where each subsequent month's revenue is also lower. In this case, the change in revenue from last month to previous month was -180000, and the percentage change was -18.0%. This suggests that the revenue is not just decreasing by a fixed amount each month, but also by a percentage."
+    }
+  ]
+}

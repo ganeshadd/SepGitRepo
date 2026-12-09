@@ -37,7 +37,19 @@ embeddings=OllamaEmbeddings(model="nomic-embed-text")
 
 ## 5. Vector DB
 vectorstore=Chroma.from_documents(documents=chunks,embedding=embeddings,persist_directory="./rag_demo")
-retriever =vectorstore.as_retriever(search_kwargs={"k":3})
+##retriever =vectorstore.as_retriever(search_kwargs={"k":3})
+retriever =vectorstore.as_retriever(
+    search_type='mmr',
+    search_kwargs={
+        "k":5,
+        "fetch_k":20,
+        "lambda_mult":1.0
+        #1.0- similarity into consideration
+        #0.5- blanacing similarity/diversity
+        #0.2- it gives diversity
+
+    }
+)
 print("Vector DB Created")
 
 ## 6. LLM for processing the extracted content 
