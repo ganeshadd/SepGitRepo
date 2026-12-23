@@ -43,7 +43,7 @@ Researcher_task =Task(
 agent=researcher
 
 )
-
+#
 # TASK 2
 Analyst_task =Task(
     description="Analyze the copetitors identified by researcher task also evaluate their potential strenghs and weakness",
